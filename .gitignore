@@ -1,0 +1,4 @@
+# Full DiPALM runs are large and reproducible from the supplied input.
+R500_DiPALM_10_iterations/
+R500_DiPALM_100_iterations/
+.DS_Store
