@@ -1,6 +1,6 @@
 # DiPALM time-course transcriptomics chapter
 
-This repository contains the data, R scripts, and figures for an R500 control-versus-cold worked example in a *Methods in Molecular Biology* chapter on DiPALM. The protocol can be applied to other time-course comparisons; `R500` identifies this example, not a DiPALM requirement.
+This repository contains the data, R scripts, and figures for an R500 control-versus-cold example dataset in a *Methods in Molecular Biology* chapter on DiPALM. The protocol can be applied to other time-course comparisons; `R500` identifies this example, not a DiPALM requirement.
 
 ## Start here
 
