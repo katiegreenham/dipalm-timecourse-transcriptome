@@ -42,6 +42,6 @@ The example merge changes cluster 71 labels to 57 in a **separate** CSV. The ori
 - `ExprsGenes.RData`, `prepare_r500_dipalm.R`, `R500_gene_id_map.csv`: source object, conversion script, and identifier map for the example.
 - `R500_post_DiPALM_10_iterations/`: completed kME and kMed assignment tables, optional peak-change groups, and complete cluster-profile PDFs.
 - `R500_kME_merge_review/`: cluster similarity, candidate pairs, and a separate illustrative merged assignment table.
-- `figures/`: separate chapter figure files. Figures 2–6 have vector EPS exports with embedded fonts and PDF previews; Figure 1 is the current author-supplied PDF. Captions are in the manuscript. Figure 2 and Figure 6 have individually labeled A and B panels.
+- `figures/`: one PDF per chapter figure. Figures 2 and 6 each combine their A and B panels on a single page; Figures 3–5 also have EPS versions. Captions are in the manuscript.
 
 The R scripts use R500 file names and dimensions to document this worked example. For another dataset, update paths, expected sample counts, biological replicate labels, power choice, and any selected cluster identifiers before running them. Do not interpret cluster numbers as portable across runs.
